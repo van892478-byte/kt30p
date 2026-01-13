@@ -1,0 +1,65 @@
+body {
+    background-color: #fff7ed;
+    font-family: cursive;
+    color: #92400e;
+}
+
+.page-title {
+    background-color: #fde68a;
+    text-align: center;
+    padding: 15px;
+}
+
+.nav-menu {
+    background-color: #fed7aa;
+    list-style: none;
+    text-align: center;
+    padding: 10px;
+}
+
+.nav-menu li {
+    display: inline;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+.main-image {
+    width: 70%;
+    display: block;
+    margin: 20px auto;
+}
+
+.section-box {
+    background-color: white;
+    margin: 20px;
+    padding: 15px;
+}
+
+.section-title {
+    margin-bottom: 10px;
+}
+
+.section-text {
+    margin-left: 5px;
+}
+
+.doctor-list,
+.commit-list {
+    margin-left: 25px;
+}
+
+.doctor-list li {
+    padding: 5px;
+}
+
+.doctor-list li:hover {
+    background-color: #78350f;
+    color: yellow;
+}
+
+.page-footer {
+    background-color: #78350f;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
